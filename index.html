@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Finder</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🍑 Recipe Finder</h1>
+
+    <p class="subtitle">
+      Wpisz składniki, które masz w domu
+    </p>
+
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="ingredientsInput"
+        placeholder="np. makaron, ser, jajka"
+      />
+
+      <button id="searchBtn">
+        Szukaj
+      </button>
+
+    </div>
+
+    <div id="recipesContainer"></div>
+<div id="recipeModal" class="modal">
+
+  <div class="modal-content">
+
+    <span id="closeModal">&times;</span>
+
+    <h2 id="modalTitle"></h2>
+
+    <h3>Składniki:</h3>
+
+    <ul id="modalIngredients"></ul>
+
+    <h3>Instrukcja:</h3>
+
+    <p id="modalInstructions"></p>
+
+  </div>
+
+</div>
+  </div>
+
+
+  <!-- MODAL -->
+
+  <div id="recipeModal" class="modal">
+
+    <div class="modal-content">
+
+      <span id="closeModal">&times;</span>
+
+      <h2 id="modalTitle"></h2>
+
+      <h3>Składniki:</h3>
+      <ul id="modalIngredients"></ul>
+
+      <h3>Instrukcja:</h3>
+      <p id="modalInstructions"></p>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
